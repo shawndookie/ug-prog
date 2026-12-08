@@ -7,7 +7,7 @@ int main(void)
 
     while (test < number)
     {
-        write(1, "Vert et Violet trop beau\n", 25);
+        write(1, "moi et elle trop beau\n", 17);
         test = test + 1;
     }
 
