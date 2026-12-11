@@ -1,14 +1,13 @@
-#include <unistd.h>
+void	ft_print(void);
 
-void ft_print(void)
+void	ft_print_more(int number)
 {
-    write(1, "Memento mori.\n", 15);
-}
+	int	i;
 
-void ft_print_more(int number){
-    int boucle = 0;
-    while(boucle < number){
-        ft_print();
-        boucle += 1;
-    }
+	i = 0;
+	while (i < number)
+	{
+		ft_print();
+		i++;
+	}
 }
