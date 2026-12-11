@@ -1,8 +1,6 @@
 #include <unistd.h>
 
-void ft_print(void)
+void	ft_print(void)
 {
-    write(1, "Memento mori.\n", 15);
+	write(1, "memento mori\n", 13);
 }
-    ft_print();
-return 0;
