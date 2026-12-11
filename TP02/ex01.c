@@ -1,24 +1,14 @@
-int	ft_is_prime(int number)
-{
-	int	i;
+#include <unistd.h>
 
-	if (number < 2)
-		return (0);
-	i = 2;
-	while (i <= number / i)
-	{
-		if (number % i == 0)
-			return (0);
-		i++;
-	}
-	return (1);
+void ft_print(void)
+{
+    write(1, "memento mori\n", 13);
 }
 
-int	ft_find_next_prime(int number)
-{
-	if (number < 2)
-		number = 2;
-	while (!ft_is_prime(number))
-		number++;
-	return (number);
+void ft_print_more(int number){
+    int boucle = 0;
+    while(boucle < number){
+        ft_print();
+        boucle += 1;
+    }
 }
